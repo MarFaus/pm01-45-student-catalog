@@ -26,7 +26,7 @@ input{width:100%;padding:10px 12px;border:1px solid #c9d0dd;border-radius:8px;fo
 input[aria-invalid=true]{border-color:var(--err)}
 .error{color:var(--err);font-size:14px;margin-top:4px}
 .actions{display:flex;gap:16px;align-items:center;margin-top:20px}
-@media (max-width:600px){h1{font-size:23px}th:nth-child(3),td:nth-child(3){display:none}}
+@media (max-width:600px){h1{font-size:23px}th:nth-child(4),td:nth-child(4){display:none}}
 </style>
 </head>
 <body><div class="wrap">@yield('content')</div></body>

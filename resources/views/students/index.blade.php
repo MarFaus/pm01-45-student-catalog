@@ -11,10 +11,10 @@
   <p class="empty">Студентов пока нет. Добавьте первого.</p>
 @else
   <table>
-    <thead><tr><th>ФИО</th><th>Группа</th><th>Почта</th></tr></thead>
+    <thead><tr><th>№</th><th>ФИО</th><th>Группа</th><th>Email</th></tr></thead>
     <tbody>
     @foreach ($students as $student)
-      <tr><td>{{ $student->full_name }}</td><td>{{ $student->group_name }}</td><td>{{ $student->email }}</td></tr>
+      <tr><td>{{ $loop->iteration }}</td><td>{{ $student->full_name }}</td><td>{{ $student->group_name }}</td><td>{{ $student->email }}</td></tr>
     @endforeach
     </tbody>
   </table>
